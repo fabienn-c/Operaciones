@@ -279,6 +279,7 @@ SUI	Mil
 SUK	C
 SVF	Mil
 SWN	C
+SWT	C
 SXY	C
 SYO	Mil
 SYS	Mil
