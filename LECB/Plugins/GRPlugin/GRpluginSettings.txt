@@ -417,8 +417,8 @@ Window_APP=1,1,0,422,520,270
 
 [LEVC]
 
-List_Inbound=*,2,0,800
-List_Outbound=*,2,1735,670
+List_Inbound=*,2,0,770
+List_Outbound=*,2,1735,770
 Airport_SMR_Raw=2
 Airport_SMR_Track=2
 Airport_ModeA=2
@@ -429,11 +429,13 @@ Airport_Radius=3
 Window_APP_Extensions=0
 Window_APP_Extensions_TickWidth=0
 Window_APP_Rotation=153.6
-Window_APP=1,1,1520,371,400,300
+Window_APP=1,1,1520,165,400,300
 Window_APP_Scale=9
 Window_APP_AltFilter=7300
 System_TowerMode_AltFilter_Low=290
-Airport_Runway_Thr=30:N039.29.01.032:W000.28.00.036
-Airport_Runway_End=30:N039.29.01.032:W000.28.00.036
-Airport_Runway_Thr=12:N039.29.50.394:W000.30.09.439
-Airport_Runway_End=12:N039.29.50.394:W000.30.09.439
+Airport_Runway_Thr=30:N039.29.05.190:W000.28.10.960
+Airport_Runway_End=30:N039.29.00.900:W000.27.59.700
+Airport_Runway_Thr=12:N039.29.46.870:W000.30.00.410
+Airport_Runway_End=12:N039.29.46.870:W000.30.00.410
+Airport_Runway_Thr_Elev=30,175
+Airport_Runway_Thr_Elev=12,240

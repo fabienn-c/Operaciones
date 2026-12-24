@@ -3,8 +3,6 @@ DisplayTypeNeedRadarContent:0
 DisplayTypeGeoReferenced:1
 SECTORFILE:
 SECTORTITLE:
-Geo:LEVC Groundlayout GND:
-Regions:LEVC Groundlayout:polygon
 SHOWC:1
 SHOWSB:0
 BELOW:0
@@ -18,6 +16,6 @@ DISABLEPANNING:1
 DISABLEZOOMING:1
 DisplayRotation:153.60000
 TAGFAMILY:Matias (built in)
-WINDOWAREA:39.478464:-0.510611:39.498159:-0.463978
+WINDOWAREA:39.479130:-0.507780:39.496998:-0.460727
 PLUGIN:Ground Radar plugin:GroundMode:LEVC
 PLUGIN:TopSky plugin:NoDraw:1
