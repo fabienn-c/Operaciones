@@ -195,8 +195,8 @@ Label=GND:ARR:3:GS,0,0,1:AFL,0,1,30:CFL,0,1,300:ADEP,0,1
 
 [LEAL]
 
-List_Inbound=*,2,0,725
-List_Outbound=*,2,1730,610
+List_Inbound=*,2,0,770
+List_Outbound=*,2,1730,770
 Airport_SMR_Raw=2
 Airport_SMR_Track=2
 Airport_ModeA=2
@@ -204,10 +204,12 @@ Airport_ModeS=2
 Airport_Dep_Transfer_Height=1000
 Airport_Elevation=142
 Airport_Radius=2
+Airport_Runway_Thr_Elev=10,142
+Airport_Runway_Thr_Elev=28,43
 Window_APP_Extensions=0
 Window_APP_Extensions_TickWidth=0
 Window_APP_Rotation=-10
-Window_APP=1,1,0,335,680,270
+Window_APP=1,1,1540,512,380,240
 Window_APP_AltFilter=7000
 System_TowerMode_AltFilter_Low=192
 
